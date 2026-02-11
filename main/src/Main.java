@@ -2,4 +2,5 @@
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 void main() {
     System.out.print("Hola Mundo");
+    System.out.print("Línea agregada");
 }
